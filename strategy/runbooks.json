@@ -140,6 +140,72 @@
       ]
     },
     {
+      "slug": "luxor9-full-campaign",
+      "title": "LUXOR9 Full Campaign Activation",
+      "mode": "NEXUS-Full",
+      "duration": "90 days",
+      "summary": "Dual-track 90-day launch for LUXOR9: public developer GTM for the Ultra Plan plus the invitation-only 'The Nine' patron program, activated together under one brand.",
+      "doc": "strategy/runbooks/scenario-luxor9-full-campaign.md",
+      "roster": [
+        {
+          "group": "Convergence Command",
+          "activation": "always",
+          "agents": [
+            "agents-orchestrator",
+            "business-strategist",
+            "marketing-social-media-strategist",
+            "design-brand-guardian",
+            "support-analytics-reporter"
+          ]
+        },
+        {
+          "group": "Track A — Platform GTM",
+          "activation": "always",
+          "agents": [
+            "marketing-content-creator",
+            "marketing-growth-hacker",
+            "marketing-seo-specialist",
+            "marketing-twitter-engager",
+            "marketing-reddit-community-builder",
+            "marketing-linkedin-content-creator",
+            "marketing-email-strategist",
+            "product-trend-researcher"
+          ]
+        },
+        {
+          "group": "Track B — The Nine",
+          "activation": "phase-gated",
+          "agents": [
+            "design-visual-storyteller",
+            "design-ui-designer",
+            "design-ux-architect",
+            "marketing-pr-communications-manager",
+            "sales-account-strategist"
+          ]
+        },
+        {
+          "group": "Paid Media",
+          "activation": "day 22+",
+          "agents": [
+            "paid-media-ppc-strategist",
+            "paid-media-paid-social-strategist",
+            "paid-media-creative-strategist",
+            "paid-media-tracking-specialist"
+          ]
+        },
+        {
+          "group": "Governance & Reporting",
+          "activation": "as needed",
+          "agents": [
+            "support-legal-compliance-checker",
+            "support-executive-summary-generator",
+            "project-management-experiment-tracker",
+            "project-manager-senior"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "incident-response",
       "title": "Incident Response",
       "mode": "NEXUS-Micro",
